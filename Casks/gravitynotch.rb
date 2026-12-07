@@ -1,6 +1,6 @@
 cask "gravitynotch" do
   version "1.7.0"
-  sha256 "3eef366376c6e82667eeb6e3d7a5b8fe8270556603c9ac516e42f354a6862e00"
+  sha256 "1baf333dc018690d3feb3fe504704a03663a61d979ad623ed4c9965a123f1bcb"
 
   url "https://github.com/adrielakak/GravityNotch/releases/download/gravitynotch-v#{version}/GravityNotch.dmg"
   name "GravityNotch"
